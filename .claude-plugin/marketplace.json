@@ -1,0 +1,14 @@
+{
+  "name": "postclock",
+  "owner": { "name": "PostClock", "email": "support@postclock.social" },
+  "metadata": { "description": "PostClock for Claude Code: schedule posts to nine social networks and check how they did." },
+  "plugins": [
+    {
+      "name": "postclock",
+      "source": "./plugins/postclock",
+      "description": "Schedule posts to Instagram, TikTok, YouTube, Facebook, Threads, LinkedIn, Bluesky, Mastodon and Pinterest, and check results and comments, from Claude Code.",
+      "category": "productivity",
+      "homepage": "https://postclock.social/docs"
+    }
+  ]
+}

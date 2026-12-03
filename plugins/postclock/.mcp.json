@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postclock": {
+      "type": "http",
+      "url": "https://postclock.social/api/mcp"
+    }
+  }
+}

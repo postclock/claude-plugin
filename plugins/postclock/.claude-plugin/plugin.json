@@ -1,0 +1,9 @@
+{
+  "name": "postclock",
+  "version": "1.0.0",
+  "description": "Schedule posts to nine social networks and check results and comments with PostClock.",
+  "author": { "name": "PostClock", "email": "support@postclock.social", "url": "https://postclock.social" },
+  "homepage": "https://postclock.social/docs",
+  "license": "MIT",
+  "keywords": ["social media", "scheduling", "instagram", "tiktok", "youtube", "linkedin"]
+}
